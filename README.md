@@ -107,7 +107,7 @@ The main configuration file `.kopytkorc` should be placed in the root folder of 
 }
 ```
 Available fields:
-- `archivePath [@type string @optional]` - path to the app archive to generate; default value as in the example file above
+- `archivePath [@type string @optional]` - path to the app archive to generate; default value as in the example file above. The archive format is derived from the extension: `.squashfs` creates a compressed SquashFS image (requires `squashfs-tools` to be installed), anything else (e.g. `.zip`) creates a ZIP
 - `generatedPackagePath [@type string @optional]` - path to the app package to generate; default value as in the example file above
 - `baseManifest [@type string @required]` - base manifest file path. Having the file is sufficient to run the Roku app
 - `localManifestOverride [@type string @optional]` - path to the configuration file that overrides all other settings. Usually the file is on the git ignore list

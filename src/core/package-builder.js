@@ -4,11 +4,13 @@ const KopytkoError = require('../errors/kopytko-error');
 const Archiver = require('./archiver');
 
 module.exports = class PackageBuilder {
+  _archiveFormat;
   _env;
   _sourceDir;
   _tempDir;
 
-  constructor({ env, sourceDir, tempDir }) {
+  constructor({ archiveFormat, env, sourceDir, tempDir }) {
+    this._archiveFormat = archiveFormat;
     this._env = env;
     this._sourceDir = sourceDir;
     this._tempDir = tempDir;
@@ -31,7 +33,7 @@ module.exports = class PackageBuilder {
   }
 
   archive(archivePath) {
-    return new Archiver().archive(archivePath, this._tempDir);
+    return new Archiver(this._archiveFormat).archive(archivePath, this._tempDir);
   }
 
   removeTemporaryFiles() {

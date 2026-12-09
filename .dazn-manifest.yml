@@ -1,0 +1,9 @@
+dazn-manifest: 4.2.0
+owner: Kopytko@dazn
+systems:
+- name: kopytko packager
+  description: packager for freamwork
+- name: kopytko packager
+  description: Modern Roku apps packager
+- name: kopytko packager
+  description: Modern Roku apps packager

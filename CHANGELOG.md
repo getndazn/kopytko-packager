@@ -1,3 +1,10 @@
+# [1.5.0](https://github.com/getndazn/kopytko-packager/compare/v1.4.3...v1.5.0) (2026-12-09)
+
+
+### Features
+
+* add support for SquashFS ([#78](https://github.com/getndazn/kopytko-packager/issues/78)) ([f96799e](https://github.com/getndazn/kopytko-packager/commit/f96799ead1d8db26417bb6cab8606dfd8b56ea0c))
+
 ## [1.4.3](https://github.com/getndazn/kopytko-packager/compare/v1.4.2...v1.4.3) (2026-07-06)
 
 

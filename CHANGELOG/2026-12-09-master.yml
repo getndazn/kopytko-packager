@@ -1,0 +1,4 @@
+- type: added
+  m: Add manifest
+  owner: GideonPARANOID
+  service: kopytko-packager

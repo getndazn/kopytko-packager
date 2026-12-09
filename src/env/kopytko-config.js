@@ -36,8 +36,12 @@ function sortPlugins(envPlugins, globalPlugins) {
 const manifest = getManifestConfig();
 const stringTemplateResolveData = { args, manifest };
 
+const archivePath = resolveStringTemplate(kopytkorc.getArchivePath(args.env), stringTemplateResolveData);
+const archiveFormat = archivePath.toLowerCase().endsWith('.squashfs') ? 'squashfs' : 'zip';
+
 module.exports = {
-  archivePath: resolveStringTemplate(kopytkorc.getArchivePath(args.env), stringTemplateResolveData),
+  archiveFormat,
+  archivePath,
   generatedPackagePath: resolveStringTemplate(kopytkorc.getGeneratedPackagePath(args.env), stringTemplateResolveData),
   ignoredFiles: [], // Empty array for now. Eventually to add later.
   manifest,
